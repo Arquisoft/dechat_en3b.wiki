@@ -55,8 +55,55 @@ Due to next week:
 * Make a skeleton of our app to discuss it next week.
 
 @nicomencia will be in charge of the next meeting minute.
+
 ### Meeting 4
+Topic: Structure of our app.
+Date: 21/2/2019
+Participants: Nicolás Mencía, Juan Sánchez-Ocaña, David González, Jonás Martínez and Daniel Villanueva.
+Objectives: 
+
+* Fix and create the index.html with all the documentation.
+* Add user HTML interface prototype 
+
+Due to next week:
+
+* Change/simplify some parts of the documentation and clean it
+* Install maven and learn how to generate the documentation in HTML
+* Generate a script in order to do an automatic documentation generation
+* Part 5 'Design decisions' make the documentation
+
+@UO258418  will be in charge of the next meeting minute.
+
 ### Meeting 5
+Topic: Change project from maven to npm (node.js)
+Date: 28/2/19
+Participants: Daniel Villanueva, Juan Sánchez-Ocaña and Jonás Martínez
+Objectives:
+* Change the project structure to work with node.js
+* Try the solid-auth-client module
+
+Due to next week:
+* Design the login window
+* Create some tests
+* Study RTC technology to get confortable with it
+
+@danivilla9 will be in charge of the next meeting minute 
+
 ### Meeting 6
+Topic: Work in the login and setup for sending messages
+Date: 7/3/19
+Participants: Nicolás Mencía, Juan Sánchez-Ocaña, David González, Jonás Martínez and Daniel Villanueva.
+Objectives:
+* Figure out what to do with the original package.json from the project and the one from Angular [x]
+* Synchronize project with coverall: Upload main project to Github
+* Adapt chat interface to angular (html and css)
+* Configure travis.yml for additional testing features
+* Get PODs for testing
+* Develop methods to modify the interface items
+* Continue the documentation: build it and fix it if necessary
+
+Due to next week:
+
+@UO252376 will be in charge of the next meeting minute
 ### Meeting 7
 ### Meeting 8
