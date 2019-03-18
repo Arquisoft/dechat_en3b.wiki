@@ -4,9 +4,9 @@ Date: 31/1/2019
 Participants: Nicolás Mencía, Juan Sánchez-Ocaña, David González, Jonás Martínez and Daniel Villanueva.
 Objectives: Decide the language(s) for the project, role assignments and computer setup.
 
-    Instead of using git through console, we decided to use GitKraken.
-    Using JavaScript has been highly recommended, and having a course this two "light" weeks for refreshing it too.
-    Rotating roles for the minutes, documentation and software development have been considered.
+* Instead of using git through console, we decided to use GitKraken.
+* Using JavaScript has been highly recommended, and having a course this two "light" weeks for refreshing it too.
+* Rotating roles for the minutes, documentation and software development have been considered.
 
 Due to next week:
 
