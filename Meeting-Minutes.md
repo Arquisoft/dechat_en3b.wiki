@@ -10,9 +10,9 @@ Objectives: Decide the language(s) for the project, role assignments and compute
 
 Due to next week:
 
-    Start learning / reviewing how to use JavaScript (e.g. through a CodeAcademy course)
-    Setup Git and software development IDEs in each one's computer.
-    Juan will write the minute for the next meeting.
+* Start learning / reviewing how to use JavaScript (e.g. through a CodeAcademy course)
+* Setup Git and software development IDEs in each one's computer.
+* Juan will write the minute for the next meeting.
 
 ### Meeting 2
 Topic: Documentation
@@ -20,24 +20,41 @@ Date: 7/2/2019
 Participants: Nicolás Mencía, Juan Sánchez-Ocaña, David González, Jonás Martínez and Daniel Villanueva.
 Objectives: Assign documentation files 1-4. Discuss Arc_42 syntax.
 
-    All programmers should do the SOLID tutorial (https://solid.inrupt.com/docs/app-on-your-lunch-break)
-    The project will be developed in JavaScript. Each programmer will be in charge of the documentation of their own code.
-    The general documentation will be divided. Discuss who's in charge of organizing the docs.
-    Write documentation using AsciiDoc.
-    Current best option or the data storage is JSON. Review.
+* All programmers should do the SOLID tutorial (https://solid.inrupt.com/docs/app-on-your-lunch-break)
+* The project will be developed in JavaScript. Each programmer will be in charge of the documentation of their own code.
+* The general documentation will be divided. Discuss who's in charge of organizing the docs.
+* Write documentation using AsciiDoc.
+* Current best option or the data storage is JSON. Review.
 
 Due to next week:
 
-    Introduction and goals (intro and requirements): @uo251480
-    Introduction and goals (quality and stakeholders): @UO258418
-    Architecture constraints: @UO252376
-    System scope and context: @nicomencia
-    Solution Strategy: @danivilla9
+* Introduction and goals (intro and requirements): @uo251480
+* Introduction and goals (quality and stakeholders): @UO258418
+* Architecture constraints: @UO252376
+* System scope and context: @nicomencia
+* Solution Strategy: @danivilla9
 
 This documents should be updated with the new concrete knowledge gained during the course.
 @uo251480 will be in charge of the next meeting minute.
 
 ### Meeting 3
+Topic: Structure of our app.
+Date: 14/2/2019
+Participants: Nicolás Mencía, Juan Sánchez-Ocaña, David González, Jonás Martínez and Daniel Villanueva.
+Objectives: Discuss about how to implement the solution.
+
+* Every member should get familiar with RDF's syntax.
+* Create a [prototype of a possible starter architecture.](https://github.com/Arquisoft/dechat_en3b/issues/4)
+* Look for structures to store the data on the PODs.
+
+Due to next week:
+
+* @UO252376 is going to make the first prototype of the application interface.
+* Discuss some behavior of our chat (what will happen when the PODs are turned of, when one of them is removed...)
+* Continue with the documentation. (At least) The four documentation's topics should be fully covered up to this point.
+* Make a skeleton of our app to discuss it next week.
+
+@nicomencia will be in charge of the next meeting minute.
 ### Meeting 4
 ### Meeting 5
 ### Meeting 6
