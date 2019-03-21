@@ -1,7 +1,7 @@
 ### Meeting 1
-Topic: Beginning issues
-Date: 31/1/2019
-Participants: Nicolás Mencía, Juan Sánchez-Ocaña, David González, Jonás Martínez and Daniel Villanueva.
+Topic: Beginning issues  
+Date: 31/1/2019  
+Participants: Nicolás Mencía, Juan Sánchez-Ocaña, David González, Jonás Martínez and Daniel Villanueva.  
 Objectives: Decide the language(s) for the project, role assignments and computer setup.
 
 * Instead of using git through console, we decided to use GitKraken.
@@ -15,9 +15,9 @@ Due to next week:
 * Juan will write the minute for the next meeting.
 
 ### Meeting 2
-Topic: Documentation
-Date: 7/2/2019
-Participants: Nicolás Mencía, Juan Sánchez-Ocaña, David González, Jonás Martínez and Daniel Villanueva.
+Topic: Documentation  
+Date: 7/2/2019  
+Participants: Nicolás Mencía, Juan Sánchez-Ocaña, David González, Jonás Martínez and Daniel Villanueva.  
 Objectives: Assign documentation files 1-4. Discuss Arc_42 syntax.
 
 * All programmers should do the SOLID tutorial (https://solid.inrupt.com/docs/app-on-your-lunch-break)
@@ -38,9 +38,9 @@ This documents should be updated with the new concrete knowledge gained during t
 @uo251480 will be in charge of the next meeting minute.
 
 ### Meeting 3
-Topic: Structure of our app.
-Date: 14/2/2019
-Participants: Nicolás Mencía, Juan Sánchez-Ocaña, David González, Jonás Martínez and Daniel Villanueva.
+Topic: Structure of our app.  
+Date: 14/2/2019  
+Participants: Nicolás Mencía, Juan Sánchez-Ocaña, David González, Jonás Martínez and Daniel Villanueva.  
 Objectives: Discuss about how to implement the solution.
 
 * Every member should get familiar with RDF's syntax.
@@ -57,9 +57,9 @@ Due to next week:
 @nicomencia will be in charge of the next meeting minute.
 
 ### Meeting 4
-Topic: Structure of our app.
-Date: 21/2/2019
-Participants: Nicolás Mencía, Juan Sánchez-Ocaña, David González, Jonás Martínez and Daniel Villanueva.
+Topic: Structure of our app.  
+Date: 21/2/2019  
+Participants: Nicolás Mencía, Juan Sánchez-Ocaña, David González, Jonás Martínez and Daniel Villanueva.  
 Objectives: 
 
 * Fix and create the index.html with all the documentation.
@@ -75,9 +75,9 @@ Due to next week:
 @UO258418  will be in charge of the next meeting minute.
 
 ### Meeting 5
-Topic: Change project from maven to npm (node.js)
-Date: 28/2/19
-Participants: Daniel Villanueva, Juan Sánchez-Ocaña and Jonás Martínez
+Topic: Change project from maven to npm (node.js)  
+Date: 28/2/19  
+Participants: Daniel Villanueva, Juan Sánchez-Ocaña and Jonás Martínez  
 Objectives:
 * Change the project structure to work with node.js
 * Try the solid-auth-client module
@@ -90,9 +90,9 @@ Due to next week:
 @danivilla9 will be in charge of the next meeting minute 
 
 ### Meeting 6
-Topic: Work in the login and setup for sending messages
-Date: 7/3/19
-Participants: Nicolás Mencía, Juan Sánchez-Ocaña, David González, Jonás Martínez and Daniel Villanueva.
+Topic: Work in the login and setup for sending messages  
+Date: 7/3/19  
+Participants: Nicolás Mencía, Juan Sánchez-Ocaña, David González, Jonás Martínez and Daniel Villanueva.  
 Objectives:
 * Figure out what to do with the original package.json from the project and the one from Angular [x]
 * Synchronize project with coverall: Upload main project to Github
@@ -106,9 +106,9 @@ Due to next week:
 
 @UO252376 will be in charge of the next meeting minute
 ### Meeting 7
-Topic: Second Checkpoint
-Date: 14/3/19
-Participants: Nicolás Mencía, Juan Sánchez-Ocaña, Jonás Martínez and Daniel Villanueva.
+Topic: Second Checkpoint  
+Date: 14/3/19  
+Participants: Nicolás Mencía, Juan Sánchez-Ocaña, Jonás Martínez and Daniel Villanueva.  
 Objectives:
 * Fix the setup of the project (currently the build does not work)
 * Consider developing the project without Angular
