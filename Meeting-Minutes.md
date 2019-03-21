@@ -106,4 +106,20 @@ Due to next week:
 
 @UO252376 will be in charge of the next meeting minute
 ### Meeting 7
+Topic: Second Checkpoint
+Date: 14/3/19
+Participants: Nicolás Mencía, Juan Sánchez-Ocaña, Jonás Martínez and Daniel Villanueva.
+Objectives:
+* Fix the setup of the project (currently the build does not work)
+* Consider developing the project without Angular
+* Finish the main functionality required
+
+Due to next week:
+* Justify why we are using Angular in the documentation: Risks (learning a new technology, learning testing frameworks) and Advantages
+* Start Behaviour Driven Development (BDD) and User Stories, which together form Acceptance Tests
+* Deploy the final application in /docs/...html.
+* Move documentation to /docs/docs (including index)
+* Update the dependencies of the project with npm update
+* Delete npm tests, as the testing in Angular is done with Karma
+* The prototype for the next point MUST work, and their functionality has to be improved
 ### Meeting 8
