@@ -24,8 +24,8 @@ In today's theory class we almost finished the first part of _Software Taxonomie
 
 #### Login for the app
 Up to this point we have a prototype of what our users _actually_ use for talking to each other, but there is something even more basic that we can implement, a login. The interesting part is that it has to be suitable for two different user profiles:
--Technical users, which know what a POD is and have one.
--Non-technical users, which don't know how the app works in the inside but want to chat with their friends too.
+* Technical users, which know what a POD is and have one.
+* Non-technical users, which don't know how the app works in the inside but want to chat with their friends too.
 There is further explanation in [this attachment](https://github.com/Arquisoft/dechat_en3b/issues/10)
 
 #### C&M - Construction tools
